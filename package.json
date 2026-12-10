@@ -1,0 +1,16 @@
+{
+  "name": "knowledge-canopy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Obsidian plugin: knowledge-graph tree view with a balloon layout (no crossing lines).",
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --format=cjs --platform=browser --target=es2020 --external:obsidian --outfile=dist/main.js",
+    "preview": "esbuild preview/preview.ts --bundle --format=iife --target=es2020 --outfile=preview/preview.js",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.2",
+    "obsidian": "1.7.2",
+    "typescript": "5.6.3"
+  }
+}

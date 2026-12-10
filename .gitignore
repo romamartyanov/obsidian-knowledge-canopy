@@ -1,0 +1,5 @@
+node_modules/
+dist/
+preview/preview.js
+preview/data.js
+preview/*.png

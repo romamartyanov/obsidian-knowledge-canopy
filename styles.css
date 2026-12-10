@@ -1,0 +1,8 @@
+.knowledge-canopy-container { display: flex; flex-direction: column; padding: 0 !important; overflow: hidden; }
+.knowledge-canopy-bar { display: flex; gap: 6px; align-items: center; padding: 6px 10px;
+  border-bottom: 1px solid var(--background-modifier-border); }
+.knowledge-canopy-search { flex: 0 1 260px; }
+.knowledge-canopy-btn { padding: 2px 10px; font-size: var(--font-ui-small); }
+.knowledge-canopy-status { margin-left: auto; color: var(--text-muted); font-size: var(--font-ui-small); }
+.knowledge-canopy-stage { flex: 1; position: relative; min-height: 0; }
+.knowledge-canopy-empty { padding: 24px; color: var(--text-muted); }

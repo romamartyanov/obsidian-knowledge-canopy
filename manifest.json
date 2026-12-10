@@ -1,0 +1,9 @@
+{
+  "id": "knowledge-canopy",
+  "name": "Knowledge Canopy",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Knowledge graph as a tree canopy: balloon layout without crossing lines, colour per topic, glow, fold/unfold hubs.",
+  "author": "romamartyanov",
+  "isDesktopOnly": false
+}
